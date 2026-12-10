@@ -17,5 +17,5 @@ object Fixture:
     list += 55
     list += 77
     list += 66
-  
+
 end Fixture

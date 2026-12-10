@@ -27,12 +27,16 @@ object Performance:
     timeThis(s"${fixture.getClass.getSimpleName} fixture creation (size = $size)"):
       for i <- 0 until size do fixture += i
 
-    timeThis(s"${fixture.getClass.getSimpleName} reps = $reps fixture size = ${fixture.length} random access"):
+    timeThis(
+      s"${fixture.getClass.getSimpleName} reps = $reps fixture size = ${fixture.length} random access"
+    ):
       for _ <- 0 until reps do
         val randomPosition = nextInt(fixture.length)
         val _ = fixture(randomPosition % size)
 
-    timeThis(s"${fixture.getClass.getSimpleName} reps = $reps fixture size = ${fixture.length} random add/remove"):
+    timeThis(
+      s"${fixture.getClass.getSimpleName} reps = $reps fixture size = ${fixture.length} random add/remove"
+    ):
       for _ <- 0 until reps do
         val randomPosition = nextInt(fixture.length)
         fixture.insert(randomPosition, 77)
