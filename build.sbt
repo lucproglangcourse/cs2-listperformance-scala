@@ -2,4 +2,4 @@ name := "cs2-listperformance-scala"
 
 version := "0.2"
 
-libraryDependencies += "org.scalatest" %% "scalatest" % "3.2.20" % Test
+libraryDependencies += "org.scalameta" %% "munit" % "1.2.4" % Test
