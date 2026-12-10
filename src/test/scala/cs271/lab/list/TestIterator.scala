@@ -1,8 +1,7 @@
 package cs271.lab.list
 
-import org.scalatest.funsuite.AnyFunSuite
-
-class TestIterator extends AnyFunSuite:
+/** Exercises iterator traversal, with expected values for students to complete. */
+class TestIterator extends munit.FunSuite:
 
   test("testEmptyList"):
     val list = Fixture.fixture()
@@ -35,9 +34,9 @@ class TestIterator extends AnyFunSuite:
     val list = Fixture.fixture()
     Fixture.populate(list)
 
-    var sum: Int = 0
-    var n: Int = 0
-    // TODO use for loop comprehension over the list to compute the average (mean) of the values
+    val sum: Int = 0
+    val n: Int = 0
+    // TODO replace these placeholders and compute the average (mean) in a loop over the list
     // (defined as the sum of the items divided by the number of items)
     assert(n == 7)
     assert((sum.toDouble / n).round == 61)
