@@ -28,15 +28,14 @@ object MapPerformance:
       for i <- 0 until size do fixture.put(i, i)
 
     timeThis(s"${fixture.getClass.getSimpleName} reps = $reps fixture size = ${fixture.size} random access"):
-      var x = 0
-      for r <- 0 until reps do
+      for _ <- 0 until reps do
         val randomPosition = nextInt(fixture.size)
-        x = fixture(randomPosition % size)
+        val _ = fixture(randomPosition % size)
 
     timeThis(s"${fixture.getClass.getSimpleName} reps = $reps fixture size = ${fixture.size} random add/remove"):
-      for r <- 0 until reps do
+      for _ <- 0 until reps do
         val randomPosition = nextInt(fixture.size)
-        fixture.put(randomPosition, randomPosition)
-        fixture.remove(randomPosition)
+        val _ = fixture.put(randomPosition, randomPosition)
+        val _ = fixture.remove(randomPosition)
 
 end MapPerformance
