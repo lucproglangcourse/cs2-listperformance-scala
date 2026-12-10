@@ -21,9 +21,9 @@ class TestList extends munit.FunSuite:
 
   test("testContains"):
     val list = Fixture.fixture()
+    assert(list.isEmpty)
     // TODO write assertions using list.contains(77)
     // that hold before and after adding 77 to the list
-    val _ = list
     fail("Not yet implemented") // remove this line when done
 
   test("testAddMultiple"):
