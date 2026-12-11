@@ -45,8 +45,8 @@ jobs:
       if: github.repository_owner != 'lucproglangcourse'
       run: |
         if [ -d src/test ] && [ -n "$(ls -A src/test)" ]; then
-	  sbt "clean ; coverage ; test ; coverageReport ; coverageOff"
-	fi
+          sbt "clean ; coverage ; test ; coverageReport ; coverageOff"
+        fi
 
     - uses: codecov/codecov-action@v7
       env:
